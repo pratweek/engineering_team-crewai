@@ -1,4 +1,3 @@
-#!/usr/bin/env python
 import sys
 import warnings
 from datetime import datetime
@@ -21,6 +20,7 @@ The system should prevent the user from withdrawing funds that would leave them 
  from buying more shares than they can afford, or selling shares that they don't have.
  The system has access to a function get_share_price(symbol) which returns the current price of a share, and includes a test implementation that returns fixed prices for AAPL, TSLA, GOOGL.
 """
+#Requirements can be changed as per need.
 
 def run():
     """
