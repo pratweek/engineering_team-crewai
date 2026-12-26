@@ -7,7 +7,7 @@ import os
 gemini_model = LLM(model="gemini/gemini-3.1-flash-lite",api_key=os.getenv("GEMINI_API_KEY"))
 
 coder_model = LLM(
-    model="openrouter/recursive/flint-v1.1:free",  # or z-ai/glm-5.3:free
+    model="openrouter/recursive/flint-v1.1:free",
     api_key=os.getenv("OPENROUTER_API_KEY"),
     temperature=0.2,
 )
